@@ -16,5 +16,22 @@
     "autorizacao": "Pedido do Vitor em 01/12/2026 (segredos sem streamer), com crédito ao canal; aprovado por ele em 01/12."
   },
   "video_url": "https://github.com/ojngta-cell/CLIPADA/releases/download/biblioteca/segredo-g6-glitch-dinheiro.mp4",
-  "audio": "sem o áudio original (voz em inglês do youtuber removida); narração + trilha própria"
+  "audio": "sem o áudio original (voz em inglês do youtuber removida); narração + trilha própria",
+  "publicado": {
+    "instagram": {
+      "id": "18478765459186154",
+      "em": "2026-12-01T22:01:51.486141+00:00",
+      "post": "2026-12-01-reel-segredo-g6-glitch-dinheiro"
+    },
+    "facebook": {
+      "id": "122110048695555261",
+      "em": "2026-12-01T22:02:05.005954+00:00",
+      "post": "2026-12-01-reel-segredo-g6-glitch-dinheiro"
+    },
+    "youtube": {
+      "id": "SdRMXh5-JUs",
+      "em": "2026-12-01T22:02:06.567162+00:00",
+      "post": "2026-12-01-reel-segredo-g6-glitch-dinheiro"
+    }
+  }
 }
