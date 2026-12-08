@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-06T10:18:00-03:00",
+  "atualizado": "2026-12-08T13:03:00-03:00",
   "conta": {
     "handle": "ojn.br01",
     "seguidores": 1,
@@ -64,6 +64,13 @@
     {
       "dia": "2026-12-06",
       "data": "2026-12-06",
+      "seguidores": 1,
+      "curtidas": 48,
+      "videos": 5
+    },
+    {
+      "dia": "2026-12-08",
+      "data": "2026-12-08",
       "seguidores": 1,
       "curtidas": 48,
       "videos": 5
